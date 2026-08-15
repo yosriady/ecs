@@ -1,7 +1,10 @@
+
+
 # Entity Component System
 
 ```elixir
 
+# Note: TimeComponent and TimeSystem are example modules; replace with your own implementations.
 ECS.Registry.start
 
 # Create an entity with a given collection of components.
